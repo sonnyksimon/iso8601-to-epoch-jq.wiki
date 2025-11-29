@@ -1,5 +1,3 @@
-# Requirements Document
-
 ## Introduction
 
 This document specifies the requirements for implementing an `iso8601_to_epoch` function in jq that converts any valid ISO-8601 date or datetime string into a Unix epoch timestamp (UTC seconds). The function must handle all ISO-8601 date formats (calendar, ordinal, week dates), time formats (with fractional components), and timezone offsets, while rejecting invalid or ambiguous inputs.
