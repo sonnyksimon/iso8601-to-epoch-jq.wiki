@@ -427,11 +427,11 @@ bash examples/comprehensive_examples.sh
 
 This project includes comprehensive documentation:
 
-- **README** (this page): User guide with usage examples and troubleshooting
-- **IMPLEMENTATION**: Technical documentation covering algorithms, design decisions, and implementation details
-- **QUICK_REFERENCE**: Quick reference guide with format tables and common examples
-- **REQUIREMENTS**: Complete specification of requirements
-- **DESIGN** Overall approach and design
+- **Home** (this page): User guide with usage examples and troubleshooting
+- **Implementation Documentation**: Technical documentation covering algorithms, design decisions, and implementation details
+- **Quick Reference Guide**: Quick reference guide with format tables and common examples
+- **Requirements Document**: Complete specification of requirements
+- **Design Document: ISO‐8601 to Unix Epoch Converter with Extended Features** Overall approach and design
 
 ## License
 
