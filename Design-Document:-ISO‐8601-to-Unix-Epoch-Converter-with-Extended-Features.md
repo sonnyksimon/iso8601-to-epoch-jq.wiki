@@ -1,5 +1,3 @@
-# Design Document: ISO-8601 to Unix Epoch Converter with Extended Features
-
 ## Overview
 
 This document describes the design for implementing the `iso8601_to_epoch` function in jq. The function converts ISO-8601 date/datetime strings (including extended features) to Unix epoch timestamps (UTC seconds). The implementation supports:
