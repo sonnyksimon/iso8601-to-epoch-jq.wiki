@@ -1,4 +1,5 @@
-### optimize critical paths
+```
+### Optimize critical paths
 
 **optimizations implemented:**
 
@@ -151,3 +152,4 @@ the optimizations implemented provide:
 - comprehensive test coverage
 
 all tests pass consistently, demonstrating the robustness and correctness of the implementation.
+```
